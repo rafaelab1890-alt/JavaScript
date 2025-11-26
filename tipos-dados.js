@@ -91,16 +91,16 @@ console. log (typeof temHabilitacao);
 
 let teste1 = 20
 let teste2 = 29
-let somar = numero1 + numero2;
+let somar = teste1 + teste2;
 console. log (somar)
 
-let subtrair = numero1 - numero2;
+let subtrair = teste1 - teste2;
 console. log (subtrair)
 
-let multiplcar = numero1 * numero2;
+let multiplcar = teste1 * teste2;
 console. log (multiplcar)
 
-let dividir = numero1 / numero2;
+let dividir = teste1 / teste2;
 console. log (dividir)
 
 console. log (typeof somar)
